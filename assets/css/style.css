@@ -1,0 +1,83 @@
+/* Minimal custom CSS - chỉ dùng khi Bootstrap không đủ */
+
+/* Mega Menu Styling */
+.dropdown-menu-mega {
+    width: 100%;
+    max-width: 1200px;
+    left: 50% !important;
+    transform: translateX(-50%);
+    margin-top: 0;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-menu-mega .dropdown-item {
+    padding: 0.5rem 0;
+    white-space: nowrap;
+}
+
+.dropdown-menu-mega .dropdown-item:hover {
+    background-color: transparent;
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Sticky Header */
+.sticky-top {
+    z-index: 1020;
+}
+
+/* Hero Section */
+.hero-section {
+    margin-top: 0;
+}
+
+/* Newsletter Section */
+.newsletter {
+    background-color: #f8f9fa;
+}
+
+/* Image Styling */
+.hero-banner img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.quick-links img,
+.featured-products img {
+    transition: transform 0.3s ease;
+}
+
+.quick-links img:hover,
+.featured-products img:hover {
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Footer Links Hover */
+footer a:hover {
+    color: #fff !important;
+    text-decoration: underline !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .dropdown-menu-mega {
+        position: static !important;
+        transform: none !important;
+        width: 100%;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem !important;
+    }
+}
+
